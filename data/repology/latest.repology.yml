@@ -57,6 +57,17 @@
     - frandres00@gmail.com
   licenses:
     - AGPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: hygg
+  visiblename: hygg
+  version: 0.1.21
+  origversion: null
+  status: outdated
+  summary: Minimalistic Vim-like TUI document reader
+  maintainers:
+    - frandres00@gmail.com
+  licenses:
+    - AGPL-3.0-only
 - repo: nix_unstable
   srcname: hygg
   visiblename: hygg
